@@ -1,0 +1,18 @@
+[submodule "ros2-trajectory-planner-node"]
+	path = ros2-trajectory-planner-node
+	url = https://github.com/wggRobotic/ros2-trajectory-planner-node.git
+[submodule "ros2-inverse-kinematics-node"]
+	path = ros2-inverse-kinematics-node
+	url = https://github.com/wggRobotic/ros2-inverse-kinematics-node.git
+[submodule "ros2-waveshare-servo-driver-node"]
+	path = ros2-waveshare-servo-driver-node
+	url = https://github.com/wggRobotic/ros2-waveshare-servo-driver-node.git
+[submodule "ros2-gait-scheduler-node"]
+	path = ros2-gait-scheduler-node
+	url = https://github.com/wggRobotic/ros2-gait-scheduler-node.git
+[submodule "ros2-joyToVel-node"]
+	path = ros2-joyToVel-node
+	url = https://github.com/wggRobotic/ros2-joyToVel-node.git
+[submodule "ros2-joy-node"]
+	path = ros2-joy-node
+	url = https://github.com/wggRobotic/ros2-joy-node.git

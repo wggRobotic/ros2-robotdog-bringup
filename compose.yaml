@@ -1,0 +1,63 @@
+services:
+  # ros2-joy-node:
+  #     build:
+  #       context: ./ros2-joy-node
+  #       dockerfile: dockerfile
+  #     container_name: ros2-joy
+  #     network_mode: host
+  #     environment:    
+  #       - ROS_DOMAIN_ID=0
+  #       - RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+  #     privileged: true
+  
+  ros2-gait-scheduler-node:
+      build:
+        context: ./ros2-gait-scheduler-node
+        dockerfile: dockerfile
+      container_name: ros2-gs
+      network_mode: host
+      environment:    
+        - ROS_DOMAIN_ID=0
+        - RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+      
+  ros2-inverse-kinematics-node:
+      build:
+        context: ./ros2-inverse-kinematics-node
+        dockerfile: dockerfile
+      container_name: ros2-ik
+      network_mode: host
+      environment:    
+        - ROS_DOMAIN_ID=0
+        - RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+  
+  # ros2-joytovel-node:
+  #     build:
+  #       context: ./ros2-joyToVel-node
+  #       dockerfile: dockerfile
+  #     container_name: ros2-jt
+  #     network_mode: host
+  #     environment:    
+  #       - ROS_DOMAIN_ID=0
+  #       - RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+
+    
+  ros2-trajectory-planner-node:
+      build:
+        context: ./ros2-trajectory-planner-node
+        dockerfile: dockerfile
+      container_name: ros2-tp
+      network_mode: host
+      environment:    
+        - ROS_DOMAIN_ID=0
+        - RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+
+  # ros2-waveshare-node:
+  #     build:
+  #       context: ./waveshare_servos
+  #       dockerfile: dockerfile
+  #     container_name: ros2-waveshare-servos
+  #     network_mode: host
+  #     environment:    
+  #       - ROS_DOMAIN_ID=0
+  #       - RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+  #     privileged: true
