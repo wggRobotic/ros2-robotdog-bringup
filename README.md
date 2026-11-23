@@ -67,3 +67,25 @@ Die Ordnerstruktur zur Referenzierung der Docker-Compose.yaml gegenüber der jew
 3. Docker Compose starten und dabei Images aktualisieren:
     ```bash
     docker-compose up --build
+
+## Wie richte ich PenGUIn ein?
+Um PenGUIn einzurichten kann zunächst einmal die offizielle [Anleitung](https://github.com/wggRobotic/PenGUIn#Installation) befolgt werden. Anschließend kann unsere gemeinsame Konfiguration aus `penGUIn-config` nach `/config` kopiert werden. Für weitere Informationen kann auch hier in der [Dokumentation](https://github.com/wggRobotic/PenGUIn#Configuration) nachgelesen werden.
+Letztlich sollte die Struktur dann so aussehen:
+```
+robotdog-bringup/
+├── ...
+├── PenGUIn-v2.1.0-packages/
+|   └── ...
+└── PenGUIn-v2.1.0-linux/
+    ├── config/
+    |   └── ...
+    └── ...
+```
+Um das Frontend zu starten muss man vorher innerhalb von `PenGUIn-v2.1.0-packages/` den WebSocket Server und die Control Node starten:
+```
+source install/setup.bash
+ros2 launch rosbridge_server rosbridge_websocket_launch.xml
+ros2 run penguin_controll_package penGUIn_controller
+```
+Dann kann man in `PenGUIn-v2.1.0-linux` die UI mit Doppelklick auf `penGUIn` starten.
+*Anmerkung: Man kann sich hier vielleicht auch mal ein gemeinsames Skript erstellen, welches diese 4 Schritte automatisch macht, sodass man nicht so viel manuell tippen muss.*
