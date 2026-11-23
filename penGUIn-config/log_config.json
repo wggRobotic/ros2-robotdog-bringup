@@ -1,4 +1,4 @@
 [
     "/opt/ros/jazzy/*",
-    "/home/fabian/Projekte/WGG-Robotics/Pluto/PenGUIn-v2.1.0-packages/*"
+    "/home/<user>/<path>/PenGUIn-v2.1.0-packages/*"
 ]
