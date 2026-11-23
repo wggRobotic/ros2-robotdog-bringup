@@ -1,0 +1,62 @@
+[
+    {
+        "executableName": "ros2-joy-node",
+        "packageName": "joy",
+        "nodeName": "ros2-joy-node",
+        "description": "Use any bluetooth controller as input",
+        "documentationLink": "https://docs.ros.org/en/ros2_packages/jazzy/api/joy/",
+        "customCMD": "docker compose up -d --no-deps ros2-joy-node",
+        "customCancelCMD": "docker compose stop ros2-joy-node",
+        "isSelected": false
+    },
+    {
+        "executableName": "gait_scheduler",
+        "packageName": "gait_scheduler",
+        "nodeName": "ros2-gait-scheduler-node",
+        "description": "Define how the dog walks by scheduling his gait",
+        "documentationLink": "https://github.com/wggRobotic/ros2-gait-scheduler-node/",
+        "customCMD": "docker compose up -d --no-deps ros2-gait-scheduler-node",
+        "customCancelCMD": "docker compose stop ros2-gait-scheduler-node",
+        "isSelected": false
+    },
+    {
+        "executableName": "quadruped_ik_node",
+        "packageName": "quadruped_ik",
+        "nodeName": "quadruped_ik_node",
+        "description": "Calculate the required joint angles for a given coordinate",
+        "documentationLink": "https://github.com/wggRobotic/ros2-inverse-kinematics-node/",
+        "customCMD": "docker compose up -d --no-deps ros2-inverse-kinematics-node",
+        "customCancelCMD": "docker compose stop ros2-inverse-kinematics-node",
+        "isSelected": false
+    },
+    {
+        "executableName": "ros2-joytovel-node",
+        "packageName": "joytovel",
+        "nodeName": "joytovel-node",
+        "description": "Publish the received input as a Twist message",
+        "documentationLink": "https://github.com/wggRobotic/ros2-joy-node/",
+        "customCMD": "docker compose up -d --no-deps ros2-joytovel-node",
+        "customCancelCMD": "docker compose stop ros2-joytovel-node",
+        "isSelected": false
+    },
+    {
+        "executableName": "quadruped_tp_node",
+        "packageName": "quadruped_tp",
+        "nodeName": "ros2-trajectory-planner-node",
+        "description": "Calculate the trajectories for each leg",
+        "documentationLink": "https://github.com/wggRobotic/ros2-trajectory-planner-node/",
+        "customCMD": "docker compose up -d --no-deps ros2-trajectory-planner-node",
+        "customCancelCMD": "docker compose stop ros2-trajectory-planner-node",
+        "isSelected": false
+    },
+    {
+        "executableName": "ros2-waveshare-node",
+        "packageName": "waveshare_servo_driver",
+        "nodeName": "ros2-waveshare-node",
+        "description": "Custom servo driver used for our servos",
+        "documentationLink": "https://github.com/wggRobotic/ros2-waveshare-servo-driver-node/",
+        "customCMD": "docker compose up -d --no-deps ros2-waveshare-node",
+        "customCancelCMD": "docker compose stop ros2-waveshare-node",
+        "isSelected": false
+    }
+]

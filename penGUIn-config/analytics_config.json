@@ -1,0 +1,194 @@
+[
+    {
+        "type": "Topic",
+        "name": "/base_pose",
+        "description": "*optional*",
+        "category": "Position"
+    },
+    {
+        "type": "Topic",
+        "name": "/body_pose",
+        "description": "*optional*",
+        "category": "Position"
+    },
+    {
+        "type": "Topic",
+        "name": "/joint_commands",
+        "description": "*optional*",
+        "category": "Joints"
+    },
+    {
+        "type": "Topic",
+        "name": "/cmd_vel",
+        "description": "*optional*",
+        "category": "Control"
+    },
+    {
+        "type": "Topic",
+        "name": "/foot_contacts/mpc",
+        "description": "*optional*",
+        "category": "MPC"
+    },
+    {
+        "type": "Topic",
+        "name": "/gait_schedule",
+        "description": "*optional*",
+        "category": "Gait"
+    },
+    {
+        "type": "Topic",
+        "name": "/joy",
+        "description": "*optional*",
+        "category": "Control"
+    },
+    {
+        "type": "Topic",
+        "name": "/joy/set_feedback",
+        "description": "*optional*",
+        "category": "Control"
+    },
+    {
+        "type": "Topic",
+        "name": "/multi_dof_foot_contacts/mpc",
+        "description": "*optional*",
+        "category": "MPC"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_gait_scheduler_node/describe_parameters",
+        "description": "*optional*",
+        "category": "Gait"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_gait_scheduler_node/get_parameter_types",
+        "description": "*optional*",
+        "category": "Gait"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_gait_scheduler_node/get_parameters",
+        "description": "*optional*",
+        "category": "Gait"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_gait_scheduler_node/get_type_description",
+        "description": "*optional*",
+        "category": "Gait"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_gait_scheduler_node/list_parameters",
+        "description": "*optional*",
+        "category": "Gait"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_gait_scheduler_node/set_parameters",
+        "description": "*optional*",
+        "category": "Gait"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_gait_scheduler_node/set_parameters_atomically",
+        "description": "*optional*",
+        "category": "Gait"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_ik_node/describe_parameters",
+        "description": "*optional*",
+        "category": "IK"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_ik_node/get_parameter_types",
+        "description": "*optional*",
+        "category": "IK"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_ik_node/get_type_description",
+        "description": "*optional*",
+        "category": "IK"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_ik_node/list_parameters",
+        "description": "*optional*",
+        "category": "*optional*"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_ik_node/set_parameters",
+        "description": "*optional*",
+        "category": "IK"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_ik_node/set_parameters_atomically",
+        "description": "*optional*",
+        "category": "IK"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_tp_node/describe_parameters",
+        "description": "*optional*",
+        "category": "Trajectory"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_tp_node/get_parameter_types",
+        "description": "*optional*",
+        "category": "*optional*"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_tp_node/get_parameters",
+        "description": "*optional*",
+        "category": "Trajectory"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_tp_node/get_type_description",
+        "description": "*optional*",
+        "category": "Trajectory"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_tp_node/list_parameters",
+        "description": "*optional*",
+        "category": "Trajectory"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_tp_node/set_parameters",
+        "description": "*optional*",
+        "category": "Trajectory"
+    },
+    {
+        "type": "Service",
+        "name": "/quadruped_tp_node/set_parameters_atomically",
+        "description": "*optional*",
+        "category": "Trajectory"
+    },
+    {
+        "type": "Service",
+        "name": "/set_stand_height",
+        "description": "*optional*",
+        "category": "Position"
+    },
+    {
+        "type": "Service",
+        "name": "/set_step_height",
+        "description": "*optional*",
+        "category": "Position"
+    },
+    {
+        "type": "Service",
+        "name": "/set_step_width",
+        "description": "*optional*",
+        "category": "Position"
+    }
+]
